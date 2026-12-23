@@ -18,7 +18,7 @@
  
 ## Tools:
 
-[![My Skills](https://skillicons.dev/icons?i=vscode,git,github,mint)](https://skillicons.dev)
+[![My Skills](https://skillicons.dev/icons?i=vscode,git,github,linux)](https://skillicons.dev)
 
 Other Knowledge:
 
